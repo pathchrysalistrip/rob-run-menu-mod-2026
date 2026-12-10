@@ -6,8 +6,6 @@
 ![Downloads](https://img.shields.io/badge/Downloads-1M+-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
-![Banner](./assets/banner.png)
-
 ---
 
 ## 📥 Download
