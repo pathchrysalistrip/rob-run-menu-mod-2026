@@ -7,6 +7,9 @@
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ---
+<img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/d475c260-cf0f-450b-9e2b-3bca46d3adb7" />
+
+---
 
 ## 📥 Download
 
