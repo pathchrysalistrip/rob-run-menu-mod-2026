@@ -1,6 +1,6 @@
 Rob Run Mod Menu | Ultimate Unlocker & Script
 
-https://img.shields.io/badge/Version-4.5.1-blue.svg
+https://img.shields.io/badge/Version-4.5.1-blue.png
 
 https://img.shields.io/badge/Platform-Windows%20%7C%20Mac%20%7C%20Android-lightgrey.svg
 
